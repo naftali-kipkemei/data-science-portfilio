@@ -1,28 +1,24 @@
-# Data Science Portfolio by Naftali Kipkemei
+# Data Science & Analytics Portfolio
 
-This repository contains sample data science projects showcasing my skills in Machine Learning, Data Analysis, and NLP.
+Practical projects in Python, SQL, data analysis, and Natural Language Processing (NLP) by **Naftali Kipkemei**. This repository is being built step by step to showcase clean data preparation, exploratory analysis, and reproducible workflows.
 
-## Projects:
+## Focus Areas
+* **Data Analysis & Reporting:** SQL queries, data exploration, segmentation, and clear business summaries.
+* **NLP & Applied AI:** Text processing, keyword extraction, and similarity scoring workflows.
+* **Data Quality & Validation:** Checking datasets for missing values, duplicates, and formatting consistency.
 
-### 1. Customer Segmentation using K-Means
-- Segments customers based on spending behavior.
-- Uses **Pandas, Scikit-Learn, Matplotlib, and Seaborn**.
+## Tools & Technologies
+* **Languages & Data:** Python, SQL, Pandas, NumPy
+* **NLP & ML:** spaCy, NLTK, scikit-learn
+* **Visualization & BI:** Matplotlib, Seaborn, Tableau, Excel
+* **Version Control:** Git, GitHub
 
-### 2. Sales Forecasting using Time Series Analysis
-- Predicts future sales using **ARIMA and Prophet models**.
+## Repository Roadmap
+* `01-nlp-resume-matcher/` — Resume and job description text comparison *(in progress)*
+* `02-sql-business-analytics/` — Business KPIs and customer analysis *(planned)*
+* `03-data-cleaning-and-qa-pipeline/` — Data quality and validation checks *(planned)*
 
-### 3. Sentiment Analysis on Product Reviews
-- Analyzes customer reviews using **Natural Language Processing (NLP) and VADER Sentiment Analysis**.
-
-## Datasets
-- **customer_data.csv**: Sample customer segmentation data.
-- **sales_data.csv**: Sales data for time series forecasting.
-- **reviews.csv**: Product reviews with sentiment labels.
-
-## How to Use
-1. Clone this repository.
-2. Open Jupyter Notebook and run the projects.
-3. Explore the datasets and modify the models for better insights.
-
----
-By **Naftali Kipkemei**
+## Contact & Profiles
+* **LinkedIn:** https://www.linkedin.com/in/naftali-kipkemei
+* **GitHub:** https://github.com/naftali-kipkemei
+* 
